@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: supply_chain
+    schema: raw
+    tables:
+      - name: dataco_supply_chain

@@ -1,0 +1,11 @@
+# .gitignore
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+DataCoSupplyChainDataset.csv
+*.log
+target/
+dbt_packages/
+logs/
